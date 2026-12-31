@@ -1,30 +1,812 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>My Static Website</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Official portfolio of Hafiz Abdullah Badar Phulpoto — Software Engineering Student, Hafiz-e-Quran, Entrepreneur and Student Leader.">
+
+    <meta name="author" content="Hafiz Abdullah Badar Phulpoto">
+
+    <title>Hafiz Abdullah Badar | Official Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="scripts.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <h1>My Static Website</h1>
-        <p>DevOps Fundamentals</p>
+    <div id="progress-bar"></div>
+
+    <!-- Navigation -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">AB<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle" aria-label="Change theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <button id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+        </nav>
     </header>
 
+    <!-- Hero Section -->
+
     <main>
-        <h2>Welcome to My Website</h2>
-        <p>Created by Abdullah Badar</p>
-        <button onclick="showMessage()">Click Me</button>
-        <p id="message"></p>
+
+    <section class="hero" id="home">
+
+        <div class="hero-glow"></div>
+
+        <div class="container hero-grid">
+
+            <div class="hero-content reveal">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    Welcome to my digital portfolio
+                </div>
+
+                <p class="arabic" lang="ar" dir="rtl">
+                    بسم الله الرحمن الرحيم
+                </p>
+
+                <h1>
+                    Hafiz Abdullah
+                    <span>Badar Phulpoto.</span>
+                </h1>
+
+                <h2 class="typing-line">
+                    I am <span id="typing"></span>
+                    <span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    Combining technology, leadership, entrepreneurship
+                    and Islamic values to create meaningful solutions
+                    and contribute positively to society.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Khairpur Mirs, Sindh | Lahore, Pakistan
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="profile-circle">
+                    <span>AB</span>
+                    <small>ABDULLAH BADAR</small>
+                </div>
+
+                <div class="floating-card float-one">
+                    <i class="fa-solid fa-code"></i>
+                    Software Engineering
+                </div>
+
+                <div class="floating-card float-two">
+                    <i class="fa-solid fa-book-quran"></i>
+                    Hafiz-e-Quran
+                </div>
+
+                <div class="floating-card float-three">
+                    <i class="fa-solid fa-leaf"></i>
+                    Entrepreneurship
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="statistics container reveal">
+
+        <div class="stat">
+            <h3 class="counter" data-target="7">7</h3>
+            <p>Current Semester</p>
+        </div>
+
+        <div class="stat">
+            <h3>3.07<span>/4</span></h3>
+            <p>Academic CGPA</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="3">3</h3>
+            <p>Featured Projects</p>
+        </div>
+
+        <div class="stat">
+            <h3>100<span>%</span></h3>
+            <p>Commitment to Learning</p>
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section class="section container" id="about">
+
+        <div class="section-heading reveal">
+            <span>01 / Introduction</span>
+            <h2>About <em>Me</em></h2>
+            <p>Technology, faith, leadership and purpose.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="glass-card reveal">
+
+                <h3>My Journey</h3>
+
+                <p>
+                    I am Hafiz Abdullah Badar Phulpoto, a Software
+                    Engineering student at the University of Central
+                    Punjab, Lahore, originally from Khairpur Mirs, Sindh.
+                </p>
+
+                <p>
+                    My interests include artificial intelligence,
+                    software development, automated testing,
+                    DevOps and modern web technologies.
+                </p>
+
+                <p>
+                    Alongside my technical education, I am a
+                    Hafiz-e-Quran with an interest in Islamic
+                    education, community service, entrepreneurship
+                    and student leadership.
+                </p>
+
+                <a href="#experience" class="text-link">
+                    Discover my experience
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="about-features">
+
+                <article class="glass-card feature reveal">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <div>
+                        <h3>Technology</h3>
+                        <p>Building practical software solutions.</p>
+                    </div>
+                </article>
+
+                <article class="glass-card feature reveal">
+                    <i class="fa-solid fa-book-quran"></i>
+                    <div>
+                        <h3>Islamic Education</h3>
+                        <p>Faith, knowledge and personal discipline.</p>
+                    </div>
+                </article>
+
+                <article class="glass-card feature reveal">
+                    <i class="fa-solid fa-people-group"></i>
+                    <div>
+                        <h3>Leadership</h3>
+                        <p>Teamwork, communication and community service.</p>
+                    </div>
+                </article>
+
+                <article class="glass-card feature reveal">
+                    <i class="fa-solid fa-seedling"></i>
+                    <div>
+                        <h3>Entrepreneurship</h3>
+                        <p>Agriculture and sustainable business growth.</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section class="section alternate" id="education">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>02 / Academic Background</span>
+                <h2>My <em>Education</em></h2>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item reveal">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="glass-card">
+                        <span class="tag">2023 - Present</span>
+                        <h3>BS Software Engineering</h3>
+                        <h4>University of Central Punjab, Lahore</h4>
+                        <p>
+                            Seventh semester with a focus on software
+                            development, AI, software quality assurance,
+                            requirements engineering and DevOps.
+                        </p>
+                    </div>
+
+                </article>
+
+                <article class="timeline-item reveal">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="glass-card">
+                        <span class="tag">Islamic Education</span>
+                        <h3>Hifz-ul-Quran</h3>
+                        <h4>Jamia Asma Bint Umays, Makkah</h4>
+                        <h4>Jamia Tul Khair, Lahore</h4>
+                        <p>
+                            Quran memorization and Islamic education,
+                            emphasizing discipline, dedication and faith.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section class="section container" id="skills">
+
+        <div class="section-heading reveal">
+            <span>03 / Technical Expertise</span>
+            <h2>Skills &amp; <em>Technologies</em></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-code card-icon"></i>
+                <h3>Programming</h3>
+
+                <div class="tech-tags">
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </article>
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-globe card-icon"></i>
+                <h3>Web &amp; Mobile</h3>
+
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>React.js</span>
+                    <span>React Native</span>
+                    <span>Flask</span>
+                </div>
+
+            </article>
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-brain card-icon"></i>
+                <h3>Artificial Intelligence</h3>
+
+                <div class="tech-tags">
+                    <span>DistilBERT</span>
+                    <span>Machine Learning</span>
+                    <span>NLP</span>
+                    <span>Hugging Face</span>
+                    <span>Whisper</span>
+                </div>
+
+            </article>
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-cloud card-icon"></i>
+                <h3>DevOps</h3>
+
+                <div class="tech-tags">
+                    <span>Docker</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>GitHub Actions</span>
+                    <span>Nginx</span>
+                    <span>CI/CD</span>
+                </div>
+
+            </article>
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-vial-circle-check card-icon"></i>
+                <h3>Software Testing</h3>
+
+                <div class="tech-tags">
+                    <span>Selenium</span>
+                    <span>Postman</span>
+                    <span>API Testing</span>
+                    <span>Test Automation</span>
+                    <span>PyTest</span>
+                </div>
+
+            </article>
+
+            <article class="glass-card skill-card reveal">
+
+                <i class="fa-solid fa-database card-icon"></i>
+                <h3>Software Engineering</h3>
+
+                <div class="tech-tags">
+                    <span>MySQL</span>
+                    <span>MongoDB</span>
+                    <span>UML</span>
+                    <span>SDLC</span>
+                    <span>Agile</span>
+                    <span>Jira</span>
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="glass-card proficiency reveal">
+
+            <h3>Current Learning Focus</h3>
+
+            <div class="skill-bar">
+                <div class="skill-label">
+                    <span>Software Development</span>
+                    <span>Core Focus</span>
+                </div>
+                <div class="bar-track">
+                    <div class="bar-fill" data-width="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-label">
+                    <span>Artificial Intelligence</span>
+                    <span>Active Learning</span>
+                </div>
+                <div class="bar-track">
+                    <div class="bar-fill" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-label">
+                    <span>DevOps &amp; Automation</span>
+                    <span>Active Learning</span>
+                </div>
+                <div class="bar-track">
+                    <div class="bar-fill" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-label">
+                    <span>Software Testing</span>
+                    <span>Active Learning</span>
+                </div>
+                <div class="bar-track">
+                    <div class="bar-fill" data-width="75%"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Experience -->
+
+    <section class="section alternate" id="experience">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span>04 / Professional Journey</span>
+                <h2>Leadership &amp; <em>Experience</em></h2>
+            </div>
+
+            <div class="experience-grid">
+
+                <article class="glass-card experience-card reveal">
+                    <i class="fa-solid fa-microchip card-icon"></i>
+                    <span class="tag">Student Leadership</span>
+                    <h3>Co-Director Marketing</h3>
+                    <h4>IEEE Computer Society — UCP</h4>
+                    <p>
+                        Student engagement, technical community
+                        development, marketing and event coordination.
+                    </p>
+                </article>
+
+                <article class="glass-card experience-card reveal">
+                    <i class="fa-solid fa-leaf card-icon"></i>
+                    <span class="tag">Entrepreneurship</span>
+                    <h3>Managing Director</h3>
+                    <h4>Albadar Fruit Farm</h4>
+                    <p>
+                        Contributing to agricultural business development,
+                        fruit production and the growth of our family farm.
+                    </p>
+                </article>
+
+                <article class="glass-card experience-card reveal">
+                    <i class="fa-solid fa-camera card-icon"></i>
+                    <span class="tag">Community Service</span>
+                    <h3>Media Head</h3>
+                    <h4>Seerat-un-Nabi ﷺ Committee, Khairpur</h4>
+                    <p>
+                        Digital communication, media management
+                        and promotion of community initiatives.
+                    </p>
+                </article>
+
+                <article class="glass-card experience-card reveal">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <span class="tag">Academic Engagement</span>
+                    <h3>Student Partnership Program</h3>
+                    <h4>University of Central Punjab</h4>
+                    <p>
+                        Academic collaboration in software requirements
+                        engineering and data structures.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section class="section container" id="projects">
+
+        <div class="section-heading reveal">
+            <span>05 / Portfolio</span>
+            <h2>Featured <em>Projects</em></h2>
+            <p>Selected academic and technical projects.</p>
+        </div>
+
+        <div class="filter-buttons reveal">
+
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="ai">
+                Artificial Intelligence
+            </button>
+
+            <button class="filter-btn" data-filter="web">
+                Web &amp; DevOps
+            </button>
+
+            <button class="filter-btn" data-filter="security">
+                Cybersecurity
+            </button>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="glass-card project-card reveal" data-category="ai">
+
+                <div class="project-banner ai-banner">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>TRANSCENDA</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="tag">Final Year Project — In Progress</span>
+
+                    <h3>AI Video Insight System</h3>
+
+                    <p>
+                        An AI-powered system designed to transform video
+                        content into structured notes, summaries and
+                        domain-specific learning insights.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>DistilBERT</span>
+                        <span>React</span>
+                        <span>Flask</span>
+                        <span>MongoDB</span>
+                        <span>Gemini API</span>
+                    </div>
+
+                    <button class="text-link project-details" data-project="transcenda">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="glass-card project-card reveal" data-category="web">
+
+                <div class="project-banner web-banner">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>READERS HAVEN</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="tag">DevOps Project</span>
+
+                    <h3>Readers Haven Library</h3>
+
+                    <p>
+                        A static library website using containerization,
+                        multi-stage Docker builds, Nginx and collaborative
+                        GitHub workflows.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Docker</span>
+                        <span>Nginx</span>
+                        <span>Vercel</span>
+                    </div>
+
+                    <a class="text-link"
+                       href="https://readers-haven-libary.vercel.app/index.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Live Website
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="glass-card project-card reveal" data-category="security">
+
+                <div class="project-banner security-banner">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>NETWORK ANALYSIS</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="tag">Information Security</span>
+
+                    <h3>Network Packet Analyzer</h3>
+
+                    <p>
+                        An educational packet analysis project focused
+                        on understanding Ethernet, IPv4, TCP and UDP
+                        protocols through packet parsing.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span>C</span>
+                        <span>libpcap</span>
+                        <span>Networking</span>
+                        <span>Wireshark</span>
+                    </div>
+
+                    <button class="text-link project-details" data-project="network">
+                        View Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Quote -->
+
+    <section class="quote-section">
+
+        <div class="container reveal">
+
+            <i class="fa-solid fa-quote-left"></i>
+
+            <p class="quran-quote" lang="ar" dir="rtl">
+                وَقُل رَّبِّ زِدْنِي عِلْمًا
+            </p>
+
+            <h2>“My Lord, increase me in knowledge.”</h2>
+
+            <span>Surah Taha — 20:114</span>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="section container" id="contact">
+
+        <div class="section-heading reveal">
+            <span>06 / Get In Touch</span>
+            <h2>Let's <em>Connect</em></h2>
+            <p>Open to collaboration, learning and professional opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info reveal">
+
+                <h3>Start a Conversation</h3>
+
+                <p>
+                    Interested in software engineering, artificial
+                    intelligence, entrepreneurship or community
+                    initiatives? Feel free to connect.
+                </p>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Khairpur Mirs &amp; Lahore, Pakistan</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <div>
+                        <h4>University</h4>
+                        <p>University of Central Punjab</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p id="contactEmail">your-email@example.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <form id="contactForm" class="glass-card contact-form reveal">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" required maxlength="100">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Subject of your message" required maxlength="150">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message..." required maxlength="3000"></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Open Email Draft
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <p class="form-note">
+                    This form opens your email application.
+                    It does not send messages directly.
+                </p>
+
+                <p id="formStatus" role="status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
     </main>
 
+    <!-- Footer -->
+
     <footer>
-        <p>Copyright 2026 - Abdullah Badar</p>
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">AB<span>.</span></a>
+                <p>Faith. Knowledge. Innovation. Leadership.</p>
+            </div>
+
+            <p>
+                &copy; <span id="year"></span>
+                Hafiz Abdullah Badar Phulpoto.
+                All rights reserved.
+            </p>
+
+        </div>
+
     </footer>
 
-    <script src="../js/script.js"></script>
+    <!-- Project Details Modal -->
+
+    <dialog id="projectModal">
+
+        <button id="closeModal" aria-label="Close project details">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+    </dialog>
+
+    <!-- Back to Top -->
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
 </body>
 </html>
