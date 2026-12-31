@@ -1,44 +1,78 @@
 name: Static Website CI
 
+# Workflow triggers
 on:
   push:
     branches:
       - main
+
   pull_request:
     branches:
       - main
 
+  workflow_dispatch:
+
+# Jobs
 jobs:
   build:
     name: Validate Static Website
     runs-on: ubuntu-latest
 
+    # GitHub Environment
     environment: development
 
+    # Environment variable and secret
     env:
       APP_NAME: ${{ vars.APP_NAME }}
       API_KEY: ${{ secrets.API_KEY }}
 
     steps:
+
+      # Step 1: Checkout repository
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Display Variable
-        run: echo "Application Name is $APP_NAME"
+      # Step 2: Display environment variable
+      - name: Check Variable
+        run: |
+          if [ -z "$APP_NAME" ]; then
+            echo "ERROR: APP_NAME is missing!"
+            exit 1
+          fi
+          echo "Application Name: $APP_NAME"
 
+      # Step 3: Validate secret
       - name: Check Secret
         run: |
-          test -n "$API_KEY"
-          echo "Secret is available!"
+          if [ -z "$API_KEY" ]; then
+            echo "ERROR: API_KEY secret is missing!"
+            exit 1
+          else
+            echo "Secret configured successfully!"
+          fi
 
+      # Step 4: Validate HTML
       - name: Validate HTML
-        run: test -f index.html
+        run: |
+          test -f index.html
+          echo "HTML file exists!"
 
+      # Step 5: Validate CSS
       - name: Validate CSS
-        run: test -f styles.css
+        run: |
+          test -f styles.css
+          echo "CSS file exists!"
 
+      # Step 6: Validate JavaScript
       - name: Validate JavaScript
-        run: test -f scripts.js
+        run: |
+          test -f scripts.js
+          echo "JavaScript file exists!"
 
+      # Step 7: Check JavaScript syntax
+      - name: Check JavaScript Syntax
+        run: node --check scripts.js
+
+      # Step 8: CI completed
       - name: CI Success
-        run: echo "Static website validation completed!"
+        run: echo "Static website validation completed successfully!"
